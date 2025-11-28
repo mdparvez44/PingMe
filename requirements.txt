@@ -1,0 +1,13 @@
+SpeechRecognition
+pyttsx3
+pyautogui
+pywinauto
+psutil
+pyaudio
+screen-brightness-control
+pycaw
+comtypes
+watchdog
+google-generativeai 
+requests
+pygetwindow  
